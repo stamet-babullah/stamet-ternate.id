@@ -1,0 +1,32 @@
+{
+  "videos": [
+    {
+      "title": "Sucsess story program Climaters on call Stamet Kelas I Sultan Babullah Ternate",
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3bUu9M6f7EY",
+      "thumbnail_url": "/images/placeholder-horizontal.svg",
+      "description": "Seorang petani bernama Sadam Azzam menceritakan pengalamannya beralih dari gagal panen menjadi sukses dengan hasil lebih dari 2 ton tomat setelah memanfaatkan informasi dari BMKG"
+    },
+    {
+      "title": "Judul Video mp4",
+      "source": "mp4",
+      "url": "",
+      "thumbnail_url": "",
+      "description": "Deskripsi opsional"
+    }
+  ],
+  "posters": [
+    {
+      "title": "Judul .....",
+      "image_url": "/images/placeholder-vertical.svg",
+      "description": "Deskripsi opsional",
+      "link": "/images/placeholder-vertical.svg"
+    },
+    {
+      "title": "Judul  .....",
+      "image_url": "/images/placeholder-vertical.svg",
+      "description": "Deskripsi opsional",
+      "link": "/images/placeholder-vertical.svg"
+    }
+  ]
+}

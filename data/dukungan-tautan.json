@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "section": "Dukungan",
+      "items": [
+        { "name": "Informasi Cuaca", "url": "https://cuaca.bmkg.go.id/" },
+        { "name": "Cuaca Maritim", "url": "https://maritim.bmkg.go.id/" },
+        { "name": "Cuaca Penerbangan", "url": "https://aviation.bmkg.go.id/" },
+        { "name": "CEWS (Climate Early Warning System)", "url": "https://iklim.bmkg.go.id/" },
+        { "name": "InaTEWS (Indonesia Tsunami Early Warning System)", "url": "https://inatews.bmkg.go.id/" }
+      ]
+    },
+    {
+      "section": "Tautan",
+      "items": [
+        { "name": "Pusat Pengembangan SDM", "url": "https://ppsdm.bmkg.go.id/" },
+        { "name": "STMKG", "url": "https://stmkg.ac.id/" },
+        { "name": "Dokumentasi Hukum (JDIH)", "url": "https://jdih.bmkg.go.id/" },
+        { "name": "Data Online BMKG", "url": "https://dataonline.bmkg.go.id/" },
+        { "name": "Portal SSO BMKG", "url": "https://portal.bmkg.go.id/" }
+      ]
+    }
+  ]
+}

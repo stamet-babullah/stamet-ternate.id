@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Prakiraan & Prediksi",
+    "description": "Kelompok produk yang berisi informasi mengenai sebuah estimasi dan prediksi kondisi curah hujan serta musim di masa mendatang.",
+    "items": [
+      {
+        "title": "Prakiraan Hujan Bulanan",
+        "url": "_blank",
+        "description": "Informasi mengenai estimasi jumlah curah hujan dan sifat hujan yang diprediksi akan terjadi dalam jangka waktu satu bulan ke depan."
+      },
+      {
+        "title": "Prakiraan Hujan Dasarian",
+        "url": "_blank",
+        "description": "Informasi prediksi curah hujan untuk rentang waktu 10 harian (dasarian) yang berguna untuk perencanaan pertanian dan hidrologi jangka pendek."
+      },
+      {
+        "title": "Prediksi Musim",
+        "url": "_blank",
+        "description": "Informasi mengenai perkiraan awal masuknya musim (kemarau/hujan), puncak musim, serta perbandingan sifat musim terhadap normalnya."
+      }
+    ]
+  },
+  {
+    "title": "Analisis & Monitoring",
+    "description": "Kelompok produk yang menyajikan evaluasi data cuaca yang telah terjadi serta pemantauan kondisi iklim terkini.",
+    "items": [
+      {
+        "title": "Analisis Hujan Bulanan",
+        "url": "_blank",
+        "description": "Evaluasi dan ringkasan mengenai realisasi jumlah curah hujan dan sifat hujan yang telah terjadi pada bulan sebelumnya."
+      },
+      {
+        "title": "Analisis Hujan Dasarian",
+        "url": "_blank",
+        "description": "Analisis terperinci mengenai intensitas dan distribusi curah hujan yang telah berlangsung selama periode 10 hari lalu."
+      },
+      {
+        "title": "Hari Tanpa Hujan (HTH)",
+        "url": "_blank",
+        "description": "Monitoring deret hari berturut-turut tanpa terjadinya hujan sebagai indikator awal potensi kekeringan di suatu wilayah."
+      },
+      {
+        "title": "Standardized Precipitation Index (SPI)",
+        "url": "_blank",
+        "description": "Indeks standar yang digunakan untuk memonitoring tingkat kebasahan atau kekeringan meteorologis berdasarkan data curah hujan."
+      }
+    ]
+  },
+  {
+    "title": "Publikasi & Laporan",
+    "description": "Kelompok produk yang menyediakan dokumen berkala, rangkuman informasi iklim, dan buletin resmi bulanan.",
+    "items": [
+      {
+        "title": "Kaleidoskop Bulanan",
+        "url": "_blank",
+        "description": "Rangkuman visual dan catatan ringkas mengenai fenomena iklim atau kejadian cuaca ekstrem yang menarik perhatian selama sebulan terakhir."
+      },
+      {
+        "title": "Buletin Bulanan",
+        "url": "_blank",
+        "description": "Dokumen publikasi resmi komprehensif yang memuat analisis, prakiraan iklim, serta rekomendasi kebijakan sektor terkait setiap bulannya."
+      }
+    ]
+  }
+]

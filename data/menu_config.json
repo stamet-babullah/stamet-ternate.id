@@ -1,0 +1,44 @@
+{
+  "enabled": true,
+  "primary": [
+    { "id": "home", "label": "Beranda", "to": "/", "icon": "Home" },
+    { "id": "cuaca", "label": "Cuaca", "to": "/cuaca-publik", "icon": "CloudSun" },
+    { "id": "satelit", "label": "Satelit", "to": "/satelit-cuaca", "icon": "Satellite" },
+    { "id": "gempa", "label": "Gempa", "to": "/gempa", "icon": "Activity" }
+  ],
+  "more": [
+    {
+      "section": "Profil",
+      "items": [
+        { "label": "Sejarah", "to": "/profil/sejarah" },
+        { "label": "Visi & Misi", "to": "/profil/visi-misi" },
+        { "label": "Struktur Organisasi", "to": "/profil/struktur" }
+      ]
+    },
+    {
+      "section": "Informasi",
+      "items": [
+        { "label": "Peringatan Cuaca", "to": "/cuaca-publik?tab=peringatan" },
+        { "label": "Cuaca Penerbangan", "to": "/cuaca-penerbangan" },
+        { "label": "Cuaca Maritim", "to": "/cuaca-maritim" },
+        { "label": "Informasi Iklim", "to": "/iklim" },
+        { "label": "Aloptama", "to": "/instrumentasi" },
+        { "label": "Media Publikasi", "to": "/media" }
+      ]
+    },
+    {
+      "section": "Pelayanan",
+      "items": [
+        { "label": "Layanan Data", "to": "/pelayanan" },
+        { "label": "Kunjungan Edukasi", "to": "/edukasi" }
+      ]
+    },
+    {
+      "section": "Lainnya",
+      "items": [
+        { "label": "Zona Integritas", "to": "/zona-integritas" },
+        { "label": "Kontak Kami", "to": "/kontak" }
+      ]
+    }
+  ]
+}

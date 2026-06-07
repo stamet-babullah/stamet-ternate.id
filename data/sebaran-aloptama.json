@@ -1,0 +1,290 @@
+{
+  "pos_hujan": {
+    "title": "Pos Hujan",
+    "description": "Daftar lokasi stasiun pengamatan curah hujan.",
+    "data": [
+      {
+        "nama": "Jailolo",
+        "lintang": 1.086,
+        "bujur": 127.474
+      },
+      {
+        "nama": "Ibu",
+        "lintang": 1.508,
+        "bujur": 127.555
+      },
+      {
+        "nama": "Stamet Labuha",
+        "lintang": -0.638056,
+        "bujur": 127.501111
+      },
+      {
+        "nama": "Saketa",
+        "lintang": -0.358,
+        "bujur": 127.847
+      },
+      {
+        "nama": "Kayoa",
+        "lintang": 0.051,
+        "bujur": 127.434
+      },
+      {
+        "nama": "Laiwui",
+        "lintang": -1.341,
+        "bujur": 127.641
+      },
+      {
+        "nama": "Weda",
+        "lintang": 0.35,
+        "bujur": 127.856
+      },
+      {
+        "nama": "Kobe",
+        "lintang": 0.54,
+        "bujur": 127.886
+      },
+      {
+        "nama": "Sagea",
+        "lintang": 0.462,
+        "bujur": 128.089
+      },
+      {
+        "nama": "Wairoro",
+        "lintang": 0.159,
+        "bujur": 127.881
+      },
+      {
+        "nama": "Subaim",
+        "lintang": 1.114,
+        "bujur": 128.109
+      },
+      {
+        "nama": "Akedaga",
+        "lintang": 1.133,
+        "bujur": 128.212
+      },
+      {
+        "nama": "Bunagara",
+        "lintang": 0.754,
+        "bujur": 127.808
+      },
+      {
+        "nama": "Stamet Galela",
+        "lintang": 1.838,
+        "bujur": 127.787
+      },
+      {
+        "nama": "Barumadehe",
+        "lintang": 1.076,
+        "bujur": 127.697
+      },
+      {
+        "nama": "Kuabang",
+        "lintang": 1.201,
+        "bujur": 127.905
+      },
+      {
+        "nama": "Kusuri",
+        "lintang": 1.484,
+        "bujur": 127.915
+      },
+      {
+        "nama": "Tolabit",
+        "lintang": 1.395,
+        "bujur": 127.902222
+      },
+      {
+        "nama": "Tobelo",
+        "lintang": 1.735188794,
+        "bujur": 127.9919891
+      },
+      {
+        "nama": "Stamet Ternate",
+        "lintang": 0.833,
+        "bujur": 127.383
+      },
+      {
+        "nama": "Stageof Ternate",
+        "lintang": 0.776,
+        "bujur": 127.379
+      },
+      {
+        "nama": "Gamayo",
+        "lintang": 0.815,
+        "bujur": 127.379
+      },
+      {
+        "nama": "Sasa",
+        "lintang": 0.761341,
+        "bujur": 127.335804
+      },
+      {
+        "nama": "Hiri",
+        "lintang": 0.913,
+        "bujur": 127.314
+      },
+      {
+        "nama": "Moti",
+        "lintang": 0.469,
+        "bujur": 127.421
+      },
+      {
+        "nama": "Mayau",
+        "lintang": 1.3273328,
+        "bujur": 126.3577889
+      },
+      {
+        "nama": "Sulamadaha",
+        "lintang": 0.857,
+        "bujur": 127.335
+      },
+      {
+        "nama": "Dowora",
+        "lintang": 0.707,
+        "bujur": 127.451
+      },
+      {
+        "nama": "Ome",
+        "lintang": 0.707,
+        "bujur": 127.381
+      },
+      {
+        "nama": "Payahe",
+        "lintang": 0.375,
+        "bujur": 127.698
+      },
+      {
+        "nama": "Akelamo",
+        "lintang": 0.546,
+        "bujur": 127.541
+      },
+      {
+        "nama": "Akekulano",
+        "lintang": 0.704,
+        "bujur": 127.564
+      },
+      {
+        "nama": "Wama",
+        "lintang": 0.096,
+        "bujur": 127.755
+      },
+      {
+        "nama": "Stamet Sanana",
+        "lintang": -2.062,
+        "bujur": 125.961
+      },
+      {
+        "nama": "Falabisahaya",
+        "lintang": -1.835,
+        "bujur": 125.489
+      },
+      {
+        "nama": "WAINA",
+        "lintang": -2.123,
+        "bujur": 125.874
+      },
+      {
+        "nama": "Leo Wattimena",
+        "lintang": 2.05,
+        "bujur": 128.3167
+      },
+      {
+        "nama": "Tanjung Saleh",
+        "lintang": 2.378646,
+        "bujur": 128.663043
+      },
+      {
+        "nama": "Bobong",
+        "lintang": -1.94915469,
+        "bujur": 124.3847001
+      }
+    ]
+  },
+  "arg": {
+    "title": "Automatic Rain Gauge (ARG)",
+    "description": "Daftar lokasi penakar curah hujan otomatis.",
+    "data": [
+      {
+        "nama": "ARG Panam Boang",
+        "lintang": "-0.694691",
+        "bujur": "127.466797"
+      },
+      {
+        "nama": "ARG Taraudu Kusu",
+        "lintang": "1.134126",
+        "bujur": "127.481285"
+      },
+      {
+        "nama": "ARG Taliabu",
+        "lintang": "-1.944624",
+        "bujur": "124.38372"
+      },
+      {
+        "nama": "ARG Wasile",
+        "lintang": "1.079472",
+        "bujur": "128.1334"
+      },
+      {
+        "nama": "ARG Oba Utara",
+        "lintang": "0.694296",
+        "bujur": "127.555"
+      },
+      {
+        "nama": "ARG Lanud Leo Wattimena",
+        "lintang": "2.05",
+        "bujur": "128.31666"
+      },
+      {
+        "nama": "ARG Maba",
+        "lintang": "0.68919444",
+        "bujur": "128.2930556"
+      },
+      {
+        "nama": "ARG Tobelo",
+        "lintang": "1.734923",
+        "bujur": "127.990773"
+      }
+    ]
+  },
+  "awos": {
+    "title": "Automated Weather Observing System (AWOS)",
+    "description": "Daftar lokasi sistem pengamatan cuaca otomatis, umumnya berlokasi di bandar udara.",
+    "data": [
+      {
+        "nama": "Gamar Malamo Galela",
+        "lintang": "1.837631",
+        "bujur": "127.786127"
+      },
+      {
+        "nama": "Kuabang - Kao Maluku Utara",
+        "lintang": "1.187405",
+        "bujur": "127.895501"
+      },
+      {
+        "nama": "Oesman Sidik - Labuha",
+        "lintang": "-0.636672",
+        "bujur": "127.502012"
+      },
+      {
+        "nama": "Buli - Maba",
+        "lintang": "0.91868",
+        "bujur": "128.383084"
+      },
+      {
+        "nama": "Emalamo - Sanana",
+        "lintang": "-2.098264",
+        "bujur": "125.965953"
+      },
+      {
+        "nama": "Gebe",
+        "lintang": "-0.078214",
+        "bujur": "129.459916"
+      },
+      {
+        "nama": "Babullah Ternate",
+        "lintang": "0.832047",
+        "bujur": "127.380433"
+      }
+    ]
+  }
+}

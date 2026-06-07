@@ -1,0 +1,1 @@
+import{u as a}from"./query-DVSLGdWO.js";import{s as e}from"./index-C_KS_XfN.js";const r={malut:[],indonesia:[]};function s(){return a({queryKey:["citra-satelit"],queryFn:async()=>{const t=await fetch(e.api.citraSatelit);if(!t.ok)throw new Error("Failed to load citra satelit");return await t.json()},staleTime:5*60*1e3,placeholderData:r})}export{s as u};

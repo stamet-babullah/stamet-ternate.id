@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0.0",
+  "available_locales": [
+    "id"
+  ],
+  "default_locale": "id",
+  "last_updated": "2025-01-15",
+  "hero": {
+    "title": "Zona Integritas",
+    "subtitle": "Menuju Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM).",
+    "tagline": "Komitmen Stamet Sultan Babullah Ternate",
+    "background_image_url": "/images/foto-gedung-layanan.png"
+  },
+  "pakta": {
+    "title": "Pakta Integritas",
+    "deklarasi": "Kami, seluruh jajaran Stasiun Meteorologi Sultan Babullah Ternate, menyatakan komitmen untuk mewujudkan Wilayah Bebas dari Korupsi (WBK) dengan menjunjung tinggi integritas, transparansi, dan akuntabilitas dalam setiap pelaksanaan tugas.",
+    "signed_by": "Kepala Stasiun Meteorologi Sultan Babullah",
+    "document_url": "/documents/_blank.pdf",
+    "maklumat": "Dengan ini, kami menyatakan sanggup menyelenggarakan pelayanan sesuai standar pelayanan yang telah ditetapkan dan apabila tidak menepati janji, kami siap menerima sanksi sesuai peraturan perundang-undangan yang berlaku.",
+    "substansi": [
+      {
+        "icon": "ShieldCheck",
+        "title": "Anti Korupsi",
+        "desc": "Kami tidak melakukan praktik KKN dalam tugas BMKG.",
+        "color": "red"
+      },
+      {
+        "icon": "HandCoins",
+        "title": "Tolak Gratifikasi",
+        "desc": "Menolak suap, hadiah, atau pemberian dalam bentuk apapun.",
+        "color": "amber"
+      },
+      {
+        "icon": "Eye",
+        "title": "Transparansi Data",
+        "desc": "Menjamin data cuaca yang akurat dan dapat dipertanggungjawabkan.",
+        "color": "blue"
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Pelayanan Prima",
+        "desc": "Layanan informasi meteorologi tanpa pungli dan diskriminasi.",
+        "color": "emerald"
+      },
+      {
+        "icon": "BadgeCheck",
+        "title": "Integritas & Disiplin",
+        "desc": "Mematuhi kode etik PNS dan peraturan yang berlaku.",
+        "color": "indigo"
+      },
+      {
+        "icon": "Megaphone",
+        "title": "Pelaporan Pelanggaran",
+        "desc": "Mendukung pelaporan pelanggaran melalui saluran resmi.",
+        "color": "purple"
+      }
+    ]
+  },
+  "team": {
+    "sk_number": "KEP.018/KPA/KTTE/III/2026",
+    "sk_date": "2026-03-13",
+    "sk_document_url": "/documents/ZI-SK-POKJA.pdf",
+    "leadership": {
+      "ketua": {
+        "name": "Desindra Deddy Kurniawan, S.P., M.Kom",
+        "position": "Kepala Stasiun",
+        "photo_url": ""
+      },
+      "sekretaris": {
+        "name": "Yuliana Tahir, S.E.",
+        "position": "Sekretaris Tim ZI",
+        "photo_url": ""
+      }
+    },
+    "pokja": [
+      {
+        "id": "pokja-1",
+        "number": 1,
+        "name": "Manajemen Perubahan",
+        "slug": "manajemen-perubahan",
+        "icon": "Sparkles",
+        "color": "blue",
+        "status": "aktif",
+        "target_progress_percent": 100,
+        "progress_percent": 75,
+        "coordinator": {
+          "name": "Muhammad Fauzi Bintiang, S.Tr"
+        },
+        "members": [
+          {
+            "name": "Justia Prislly Denisa Galensong, S.Tr"
+          },
+          {
+            "name": "Muhammad Fa'iz Dwitrisna, S.Tr.Met"
+          },
+          {
+            "name": "Soehardi Septianto M. Tosse, S.Tr"
+          },
+          {
+            "name": "Muhammad Shabri Syahril Haji Rauf, S.Tr.Inst"
+          },
+          {
+            "name": "Hidayatullah Hamid, S.Tr"
+          }
+        ],
+        "description": "Membangun komitmen, perubahan pola pikir, dan budaya kerja seluruh pegawai menuju ZI.",
+        "evidence_folders": []
+      },
+      {
+        "id": "pokja-2",
+        "number": 2,
+        "name": "Penataan Tata Laksana",
+        "slug": "penataan-tata-laksana",
+        "icon": "Workflow",
+        "color": "indigo",
+        "status": "aktif",
+        "target_progress_percent": 100,
+        "progress_percent": 70,
+        "coordinator": {
+          "name": "Udhi Slamet, S.P."
+        },
+        "members": [
+          {
+            "name": "Djulhaeraty Abdul Wahab, S.Tr"
+          },
+          {
+            "name": "Helmy Agus Ryadi, A.Md"
+          },
+          {
+            "name": "Dhea Widyasista, S.Tr.Met"
+          },
+          {
+            "name": "Revo Zulhan Nugroho, S.Tr.Met"
+          }
+        ],
+        "description": "Penyederhanaan proses bisnis, SOP, dan transformasi digital pelayanan.",
+        "evidence_folders": []
+      },
+      {
+        "id": "pokja-3",
+        "number": 3,
+        "name": "Penataan Sistem Manajemen SDM",
+        "slug": "penataan-sdm",
+        "icon": "Users",
+        "color": "emerald",
+        "status": "aktif",
+        "target_progress_percent": 100,
+        "progress_percent": 72,
+        "coordinator": {
+          "name": "Meiske Floura Talahatu, S.E., M.Si"
+        },
+        "members": [
+          {
+            "name": "Suratni Husen"
+          },
+          {
+            "name": "Suhaimi Basahona"
+          },
+          {
+            "name": "Suria Yasin, S.Pi., M.Si"
+          },
+          {
+            "name": "Yuliana Tahir, S.E."
+          }
+        ],
+        "description": "Pengelolaan SDM yang transparan dan berbasis kompetensi.",
+        "evidence_folders": []
+      },
+      {
+        "id": "pokja-4",
+        "number": 4,
+        "name": "Penguatan Akuntabilitas",
+        "slug": "penguatan-akuntabilitas",
+        "icon": "BarChart3",
+        "color": "amber",
+        "status": "aktif",
+        "target_progress_percent": 100,
+        "progress_percent": 80,
+        "coordinator": {
+          "name": "Andika Wirawanto, S.Tr"
+        },
+        "members": [
+          {
+            "name": "Marini Zahrina Ismah Albaar, S.Tr"
+          },
+          {
+            "name": "Farhan Radifan Ihsan, S.Tr.Inst"
+          },
+          {
+            "name": "Veyqah Dwi Muthi'ah, S.Tr.Klim"
+          },
+          {
+            "name": "Muhlis Hi. Achmad"
+          }
+        ],
+        "description": "Meningkatkan akuntabilitas kinerja dan keuangan organisasi.",
+        "evidence_folders": []
+      },
+      {
+        "id": "pokja-5",
+        "number": 5,
+        "name": "Penguatan Pengawasan",
+        "slug": "penguatan-pengawasan",
+        "icon": "ShieldCheck",
+        "color": "red",
+        "status": "aktif",
+        "target_progress_percent": 100,
+        "progress_percent": 78,
+        "coordinator": {
+          "name": "Fahmi A. Bachdar, S.T."
+        },
+        "members": [
+          {
+            "name": "Dewi Makhrantika Madiong, S.Tr"
+          },
+          {
+            "name": "Marlon De Winter, A.Md"
+          },
+          {
+            "name": "Sitti Febrilla Nukila Masri, A.Md"
+          },
+          {
+            "name": "Fachrial Nur Efendi, S.Tr.Inst"
+          }
+        ],
+        "description": "Pengawasan internal, gratifikasi, WBS, dan benturan kepentingan.",
+        "evidence_folders": []
+      },
+      {
+        "id": "pokja-6",
+        "number": 6,
+        "name": "Penguatan Kualitas Pelayanan Publik",
+        "slug": "kualitas-pelayanan",
+        "icon": "HeartHandshake",
+        "color": "teal",
+        "status": "aktif",
+        "target_progress_percent": 100,
+        "progress_percent": 82,
+        "coordinator": {
+          "name": "Fadlil Adzim, S.Tr"
+        },
+        "members": [
+          {
+            "name": "Rofi Wira Difa, S.Tr.Klim"
+          },
+          {
+            "name": "Muhamad Dzikri Abdul Fattah, S.Tr.Met"
+          },
+          {
+            "name": "Jordana Christian Halawa, S.Tr.Klim"
+          },
+          {
+            "name": "Win Azhari, S.T."
+          }
+        ],
+        "description": "Standar pelayanan, budaya pelayanan prima, dan pengelolaan pengaduan.",
+        "evidence_folders": []
+      }
+    ]
+  },
+  "metrics": {
+    "as_of": "2025-01-15",
+    "dipa_total": "Rp 4.2 Miliar",
+    "dipa_realisasi_percent": 12.5,
+    "opini_bpk": "WTP",
+    "ikm_score": 0,
+    "wbs_reports_handled": 0,
+    "upg_reports": 0
+  },
+  "innovations": [
+    {
+      "name": "E-Ticketing Data",
+      "impact": "Efisiensi 200%",
+      "description": "Transformasi digital permohonan data meteorologi.",
+      "link": "https://eticket.stamet-ternate.com",
+      "icon": "Smartphone",
+      "color": "blue",
+      "featured": true
+    },
+    {
+      "name": "Display Cuaca Bandara",
+      "impact": "Transparansi Publik",
+      "description": "Integrasi data AWS langsung ke layar publik bandara.",
+      "link": "",
+      "icon": "Monitor",
+      "color": "indigo",
+      "featured": false
+    }
+  ],
+  "documents": [
+    {
+      "title": "SK Tim Zona Integritas 2026",
+      "type": "pdf",
+      "url": "/documents/ZI-SK-POKJA.pdf",
+      "verified": true,
+      "category": "sk"
+    },
+    {
+      "title": "Pakta Integritas",
+      "type": "pdf",
+      "url": "/documents/_blank.pdf",
+      "verified": true,
+      "category": "pakta"
+    },
+    {
+      "title": "Rencana Kinerja Tahunan (RKT) Tahun 2027",
+      "type": "pdf",
+      "url": "/documents/Rencana-Kinerja-Tahunan.pdf",
+      "verified": true,
+      "category": "rkt"
+    }
+  ],
+  "media_kampanye": {
+  "videos": [
+    {
+      "title": "Sucsess story program Climaters on call Stamet Kelas I Sultan Babullah Ternate",
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3bUu9M6f7EY",
+      "thumbnail_url": "/images/placeholder-horizontal.svg",
+      "description": "Seorang petani bernama Sadam Azzam menceritakan pengalamannya beralih dari gagal panen menjadi sukses dengan hasil lebih dari 2 ton tomat setelah memanfaatkan informasi dari BMKG"
+    },
+    {
+      "title": "Judul Video mp4",
+      "source": "mp4",
+      "url": "",
+      "thumbnail_url": "",
+      "description": "Deskripsi opsional"
+    }
+  ],
+  "posters": [
+    {
+      "title": "Judul .....",
+      "image_url": "/images/placeholder-vertical.svg",
+      "description": "Deskripsi opsional",
+      "link": "/images/placeholder-vertical.svg"
+    },
+    {
+      "title": "Judul  .....",
+      "image_url": "/images/placeholder-vertical.svg",
+      "description": "Deskripsi opsional",
+      "link": "/images/placeholder-vertical.svg"
+    }
+  ]
+},
+  "whistleblowing": {
+    "wbs_portal": "https://wbs.bmkg.go.id",
+    "whatsapp": "6285146226600",
+    "email": "stamet.ternate@bmkg.go.id",
+    "description": "Laporkan dugaan pelanggaran, penyimpangan, atau tindakan korupsi secara aman dan rahasia."
+  },
+  "sections": [
+    {
+      "type": "pakta",
+      "id": "pakta",
+      "label": "Pakta Integritas",
+      "icon": "FileSignature",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "type": "team",
+      "id": "tim",
+      "label": "Tim & Pokja",
+      "icon": "Users",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "type": "metrics",
+      "id": "metrik",
+      "label": "Transparansi",
+      "icon": "BarChart3",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "type": "innovations",
+      "id": "inovasi",
+      "label": "Inovasi",
+      "icon": "Sparkles",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "type": "documents",
+      "id": "dokumen",
+      "label": "Dokumen",
+      "icon": "FileText",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "type": "media",
+      "id": "kampanye",
+      "label": "Kampanye",
+      "icon": "Megaphone",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "type": "whistleblowing",
+      "id": "wbs",
+      "label": "Whistleblowing",
+      "icon": "ShieldAlert",
+      "visible": true,
+      "order": 7
+    }
+  ]
+}

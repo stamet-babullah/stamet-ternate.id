@@ -1,0 +1,1 @@
+import{j as m}from"./react-vendor-Bns1c_gZ.js";import{c as o}from"./index-C_KS_XfN.js";function n({className:e,...t}){return m.jsx("div",{className:o("animate-pulse rounded-md bg-muted",e),...t})}export{n as S};

@@ -1,0 +1,144 @@
+{
+  "malut": [
+    {
+      "title": "Himawari-9 IR Enhanced",
+      "description": "Pada produk Himawari-9 EH menunjukkan suhu puncak awan yang didapat dari pengamatan radiasi pada panjang gelombang 10.4 mikrometer yang kemudian diklasifikasi dengan pewarnaan tertentu, dimana warna hitam atau biru menunjukkan tidak terdapat pembentukan awan yang banyak (cerah), sedangkan semakin dingin suhu puncak awan, dimana warna mendekati jingga hingga merah, menunjukan pertumbuhan awan yang signifikan dan berpotensi terbentuknya awan Cumulonimbus.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_EH_Malut.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=300,h=300/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_EH_Malut.png"
+    },
+    {
+      "title": "Himawari-9 Natural Color",
+      "description": "Produk Himawari-9 NC menggunakan metode RGB (Red Green Blue) dimana beberapa band dari data satelit digabungkan sehingga diperoleh identifikasi warna yang lebih jelas. Produk ini digunakan untuk mengamati proses konvektifitas, ketebalan awan, serta mikrofisis awan. Produk ini menggunakan band visible yang dipancarkan oleh matahari, sehingga produk ini hanya tersedia pada saat pagi hingga sore hari.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_NC_Malut.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=300,h=300/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_NC_Malut.png"
+    },
+    {
+      "title": "Himawari-9 Rainfall Potential",
+      "description": "Produk turunan Himawari-9 Potential Rainfall adalah produk yang dapat digunakan untuk mengestimasi potensi curah hujan, yang disajikan berdasarkan kategori ringan, sedang, lebat, hingga sangat lebat, dengan menggunakan hubungan antara suhu puncak awan dengan curah hujan yang berpotensi dihasilkan.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_RP_Malut.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=300,h=300/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_RP_Malut.png"
+    },
+    {
+      "title": "Polar Hotspot",
+      "description": "Deteksi Hotspot (titik api) menggunakan sensor VIIRS dan MODIS pada satelit polar (NOAA20, S-NPP, TERRA dan AQUA) memberikan gambaran lokasi wilayah yang mengalami kebakaran hutan. Satelit akan mendeteksi anomali suhu panas dibandingkan dengan sekitarnya. Observasi ini dilakukan pada siang dan malam hari untuk masing-masing satelit. Pada daerah yang tertutup awan atau blank zone, hotspot di wilayah tersebut tidak dapat terdeteksi.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HOTSPOT/Hotspot_Malut.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=300,h=300/https://inderaja.bmkg.go.id/IMAGE/HOTSPOT/Hotspot_Malut.png"
+    },
+    {
+      "title": "Sebaran Abu Vulkanik",
+      "description": "Sebaran abu vulkanik menampilkan hasil analisis abu vulkanik yang ditunjukkan dengan warna merah ditandai dengan poligon berwarna kuning. Produk ini hanya dibuat sesuai dengan informasi aktivitas gunung berapi dari VAAC Darwin.",
+      "image": "https://inderaja.bmkg.go.id/Trajektori/Dukono.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=300,h=300/https://inderaja.bmkg.go.id/Trajektori/Dukono.png"
+    }
+  ],
+  "indonesia": [
+    {
+      "title": "Himawari-9 IR Enhanced",
+      "description": "Pada produk Himawari-9 EH menunjukkan suhu puncak awan yang didapat dari pengamatan radiasi pada panjang gelombang 10.4 mikrometer yang kemudian diklasifikasi dengan pewarnaan tertentu, dimana warna hitam atau biru menunjukkan tidak terdapat pembentukan awan yang banyak (cerah), sedangkan semakin dingin suhu puncak awan, dimana warna mendekati jingga hingga merah, menunjukan pertumbuhan awan yang signifikan dan berpotensi terbentuknya awan Cumulonimbus.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_EH_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_EH_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Natural Color",
+      "description": "Produk Himawari-9 NC menggunakan metode RGB (Red Green Blue) dimana beberapa band dari data satelit digabungkan sehingga diperoleh identifikasi warna yang lebih jelas. Produk ini digunakan untuk mengamati proses konvektifitas, ketebalan awan, serta mikrofisis awan. Produk ini menggunakan band visible yang dipancarkan oleh matahari, sehingga produk ini hanya tersedia pada saat pagi hingga sore hari.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_NC_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_NC_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Water Vapor Enhanced",
+      "description": "Produk Himawari-9 WE menampilkan kondisi kelembaban atmosfer pada lapisan menengah hingga atas yang didapat dari radiasi infrared pada panjang gelombang 6.2 mikrometer. Produk ini dapat menunjukkan kondisi kelembapan udara sebagai bahan pembentukan awan, dimana wilayah yang berwarna coklat menunjukkan kondisi kering dan berwarna biru menunjukkan kondisi basah. Produk ini digunakan untuk mengamati pergerakan massa udara kering dari benua Australia pada musim kemarau.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_WE_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_WE_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Rainfall Potential",
+      "description": "Produk turunan Himawari-9 Potential Rainfall adalah produk yang dapat digunakan untuk mengestimasi potensi curah hujan, yang disajikan berdasarkan kategori ringan, sedang, lebat, hingga sangat lebat, dengan menggunakan hubungan antara suhu puncak awan dengan curah hujan yang berpotensi dihasilkan.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_RP_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_RP_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Visible",
+      "description": "Menunjukkan reflektivitas yang didapat dari pengamatan radiasi pada panjang gelombang 0.65 mikrometer. Panjang gelombang merupakan panjang gelombang yang sama dengan yang digunakan mata manusia. Sensor visible akan merekam besarnya radiasi matahari yang dipantulkan kembali oleh obyek. Oleh karena itu, citra satelit visibel tidak tersedia pada malam hari.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/MTS/VS/MTS_VS_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/MTS/VS/MTS_VS_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 RDCA",
+      "description": "Produk ini adalah hasil kolaborasi penelitian dengan JMA untuk menentukan awan Cumulus yang berpotensi menjadi Cumulonimbus (tanda positif merah) dalam 1 jam ke depan.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_RD_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HIMA/H08_RD_Indonesia.png"
+    },
+    {
+      "title": "Vektor Angin",
+      "description": "Produk ini merupakan overlay citra satelit IR1 (Inframerah pada panjang gelombang 10.4 mikrometer) dan vektor angin lapisan 850mb dari data model GSM (kecepatan angin dinyatakan dalam satuan m/s).",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/MTS/IW/MTS_IW_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/MTS/IW/MTS_IW_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Convective Cloud",
+      "description": "Produk ini adalah hasil kolaborasi penelitian dengan JMA untuk mengidentifikasi secara objektif jenis awan konvektif yang ditangkap oleh band infrared dan visibel dari satelit Himawari. Produk ini diupdate setiap 1 jam.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HCAI/CVC/HCAI_CVC_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HCAI/CVC/HCAI_CVC_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Cloud Top Height",
+      "description": "Produk ini adalah hasil kolaborasi penelitian dengan JMA untuk mengidentifikasi secara objektif tinggi puncak awan yang ditangkap oleh band infrared dari satelit Himawari. Produk ini diupdate setiap 1 jam.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HCAI/HTC/HCAI_HTC_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HCAI/HTC/HCAI_HTC_Indonesia.png"
+    },
+    {
+      "title": "Himawari-9 Cloud Type",
+      "description": "Produk ini adalah hasil kolaborasi penelitian dengan JMA untuk mengidentifikasi secara objektif jenis awan yang ditangkap oleh band infrared dan visibel dari satelit Himawari. Produk ini diupdate setiap 1 jam.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HCAI/CLC/HCAI_CLC_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HCAI/CLC/HCAI_CLC_Indonesia.png"
+    },
+    {
+      "title": "GK2A Enhanced",
+      "description": "Produk GK2A EH menunjukan suhu puncak awan yang didapat dari pengamatan radiasi pada panjang gelombang 10.4 mikrometer yang kemudian diklasifikasi dengan pewarnaan tertentu, di mana warna hitam atau biru menunjukan tidak terdapat pembentukan awan yang banyak (cerah), sedangkan semakin dingin suhu puncak awan, di mana warna mendekati jingga hingga merah, menunjukan pertumbuhawan yang signifikan dan berpotensi terbentuknya awan Cumulonimbus.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/GK2/GK2_EH_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/GK2/GK2_EH_Indonesia.png"
+    },
+    {
+      "title": "GK2A Water Vapor Enhanced",
+      "description": "Produk GK2A Water Vapor Enhancd menampilkan kondisi kelembaban atmosfer padal lapisan menengah hingga atas yang didapat dari radiasi infrared pada panjang gelombang 6.2 mikrometer. Produk ini dapat menunjukan kondisi kelembapan udara sebagai bahan pembentukan awan, dimana wilayah yang berwarna biru menunjukan kondisi basah. Produk ini digunakan untuk mngamati pergerakan massa udara kering dari benua Australia pada musim kemarau.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/GK2/GK2_WE_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/GK2/GK2_WE_Indonesia.png"
+    },
+    {
+      "title": "GSMaP Rainrate Daily",
+      "description": "Estimasi curah hujan dapat diperoleh dengan memanfaatkan satelit geostasioner (sensor Infrared) dan satelit polar (sensor microwave). Produk ini menunjukan estimasi curah hujan (mm/jam) dalam 1 hari.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/GSMAP/GSMaP_Precipitation_24hr.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/GSMAP/GSMaP_Precipitation_24hr.png"
+    },
+    {
+      "title": "GSMaP Rainrate Hourly",
+      "description": "Estimasi curah hujan dapat diperoleh dengan memanfaatkan satelit geostasioner (sensor Infrared) dan satelit polar (sensor microwave). Produk ini menunjukan estimasi curah hujan (mm/jam).",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/GSMAP/Hourly_Prec.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/GSMAP/Hourly_Prec.png"
+    },
+    {
+      "title": "GSMaP Consecutive Dry Days",
+      "description": "Perhitungan hari tanpa hujan (HTH) yang digunakan berdasarkan data GSMaP harian, sehingga diperoleh peta yang lebih detail untuk menentukan wilayah yang berpotensi terjadi kekeringan.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/GSMAP/GSMaP_HTH.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/GSMAP/GSMaP_HTH.png"
+    },
+    {
+      "title": "Polar Hotspot",
+      "description": "Deteksi Hotspot (titik api) menggunakan sensor VIIRS dan MODIS pada satelit polar (NOAA20, S-NPP, TERRA dan AQUA) memberikan gambaran lokasi wilayah yang mengalami kebakaran hutan. Satelit akan mendeteksi anomali suhu panas dibandingkan dengan sekitarnya. Observasi ini dilakukan pada siang dan malam hari untuk masing-masing satelit. Pada daerah yang tertutup awan atau blank zone, hotspot di wilayah tersebut tidak dapat terdeteksi.",
+      "image": "https://inderaja.bmkg.go.id/IMAGE/HOTSPOT/Hotspot_Indonesia.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/IMAGE/HOTSPOT/Hotspot_Indonesia.png"
+    },
+    {
+      "title": "Citra Sebaran Asap",
+      "description": "Citra sebaran asap merupakan hasil analisis sebaran asap berdasarkan metode RGB (Red Green Blue) yang di overlay dengan arah dan kecepatan angin lapisan 1000 mb, dan titik panas berdasarkan Geohotspot. Pada produk ini, wilayah sebaran asap di tandai dengan poligon berwarna merah. Oleh karena penggunaan kanal visibel pada kombinasi RGB, produk ini hanya tersedia pada siang hingga sore hari.",
+      "image": "https://inderaja.bmkg.go.id/Trajektori/Asap.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/Trajektori/Asap.png"
+    },
+    {
+      "title": "Citra Sebaran Abu Vulkanik - Dukono",
+      "description": "Sebaran abu vulkanik menampilkan hasil analisis abu vulkanik yang ditunjukkan dengan warna merah ditandai dengan poligon berwarna kuning. Produk ini hanya dibuat sesuai dengan informasi aktivitas gunung berapi dari VAAC Darwin.",
+      "image": "https://inderaja.bmkg.go.id/Trajektori/Dukono.png",
+      "thumbnail": "https://www.bmkg.go.id/cdn-cgi/image/w=600,h=450,f=webp/https://inderaja.bmkg.go.id/Trajektori/Dukono.png"
+    }
+  ]
+}
