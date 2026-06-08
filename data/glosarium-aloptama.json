@@ -1,0 +1,91 @@
+{
+  "title": "Alat Operasional Utama (ALOPTAMA)",
+  "deskripsi": "Alat Operasional Utama Stasiun Meteorologi Babullah Ternate merupakan instrumen pengamatan cuaca standar BMKG yang digunakan untuk mengukur, memantau, dan merekam unsur-unsur meteorologi secara presisi guna mendukung keselamatan penerbangan dan layanan informasi cuaca publik.",
+  "items": [
+    {
+      "name": "Sangkar Meteorologi",
+      "description": "Bangunan kayu berventilasi yang berfungsi untuk menyimpan alat-alat pengukur suhu dan kelembapan agar terhindar dari radiasi matahari langsung dan tetesan hujan.",
+      "img_url": "path/Sangkar-Meteorologi.jpg"
+    },
+    {
+      "name": "Termometer Bola Kering",
+      "description": "Alat ukur yang digunakan untuk mengetahui suhu udara permukaan yang sebenarnya pada waktu pengamatan.",
+      "img_url": "path/Termometer-Bola-Kering.jpg"
+    },
+    {
+      "name": "Termometer Bola Basah",
+      "description": "Termometer yang bolanya dibalut kain basah, digunakan bersama Termometer Bola Kering untuk menghitung kelembapan udara (Relative Humidity) dan Titik Embun (Dew Point).",
+      "img_url": "path/Termometer-Bola-Basah.jpg"
+    },
+    {
+      "name": "Termometer Maksimum",
+      "description": "Termometer air raksa yang dirancang khusus untuk mengukur suhu udara tertinggi (maksimum) dalam satu hari atau periode pengamatan tertentu.",
+      "img_url": "path/Termometer-Maksimum"
+    },
+    {
+      "name": "Termometer Minimum",
+      "description": "Termometer alkohol yang digunakan untuk mengukur suhu udara terendah (minimum) dalam periode pengamatan tertentu.",
+      "img_url": "path/Termometer-Minimum"
+    },
+    {
+      "name": "Penakar Hujan Observasi",
+      "description": "Penakar hujan manual tipe OBS (Observatory) untuk mengukur jumlah curah hujan harian yang jatuh di permukaan tanah.",
+      "img_url": "path/Penakar-Hujan-Observasi"
+    },
+    {
+      "name": "Penakar Hujan Hellmann",
+      "description": "Alat pencatat curah hujan otomatis yang dapat merekam jumlah serta intensitas waktu terjadinya curah hujan pada kertas pias.",
+      "img_url": "path/Penakar-Hujan-Hellmann"
+    },
+    {
+      "name": "Anemometer",
+      "description": "Instrumen untuk mengukur kecepatan dan arah angin permukaan secara real-time. Biasanya dipasang pada ketinggian 10 meter dari permukaan tanah.",
+      "img_url": "path/Anemometer"
+    },
+    {
+      "name": "Barometer",
+      "description": "Alat yang digunakan untuk mengukur tekanan udara. Pada stasiun penerbangan, alat ini sangat vital untuk menentukan nilai QFE dan QNH.",
+      "img_url": "path/Barometer"
+    },
+    {
+      "name": "Automatic Solar Radiation System",
+      "description": "Alat yang berfungsi untuk mengukur intensitas radiasi matahari yang jatuh ke permukaan bumi.",
+      "img_url": "path/Automatic-Solar-Radiation-System"
+    },
+    {
+      "name": "Campbell Stokes",
+      "description": "Alat berupa bola kaca masif untuk memfokuskan sinar matahari dan mencatat lama waktu penyinaran matahari (durasi radiasi matahari) dalam sehari.",
+      "img_url": "path/Campbell-Stokes"
+    },
+    {
+      "name": "Panci Penguapan Kelas A",
+      "description": "Panci bundar berukuran standar yang diisi air, digunakan untuk mengukur besarnya penguapan air harian di permukaan terbuka (Evaporasi).",
+      "img_url": "path/Panci-Penguapan-Kelas-A"
+    },
+    {
+      "name": "Hook Gauge",
+      "description": "Alat berupa kawat berujung kail yang dipasang di dalam Panci Penguapan untuk mengukur perubahan tinggi permukaan air dengan sangat presisi.",
+      "img_url": "path/Hook-Gauge"
+    },
+    {
+      "name": "Cup Counter Anemometer",
+      "description": "Alat untuk mengukur total jarak tempuh pergerakan angin dalam kurun waktu 24 jam. Biasanya dipasang di dekat Panci Penguapan.",
+      "img_url": "path/Cup-Counter-Anemometer"
+    },
+    {
+      "name": "Ceilometer",
+      "description": "Alat sensor laser yang digunakan secara otomatis untuk mengukur tinggi dasar awan dari permukaan bumi, sangat penting untuk penerbangan udara.",
+      "img_url": "path/Ceilometer"
+    },
+    {
+      "name": "Pyranometer",
+      "description": "Alat yang berfungsi untuk mengukur tingkat penyinaran atau iradiasi radiasi gelombang pendek matahari.",
+      "img_url": "path/Pyranometer"
+    },
+    {
+      "name": "Automatic Weather Station",
+      "description": "Sistem stasiun cuaca otomatis terpadu (AWS) yang dilengkapi berbagai sensor untuk memonitor unsur cuaca dan mengirimkan data secara digital dan real-time.",
+      "img_url": "path/Automatic-Weather-Station"
+    }
+  ]
+}
